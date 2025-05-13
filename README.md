@@ -8,7 +8,7 @@ A web application that manages the loaning of notebooks to students, built with 
 
 ```bash
 git clone https://github.com/ignaciosarawanski/krause-net
-cd your-project
+cd krause-net
 ```
 
 2. Set up the server
