@@ -1,0 +1,32 @@
+# Node.js dependencies
+node_modules/
+
+# Build directories
+/dist
+
+# Local environment files
+.env
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+.Thumbs
+
+# Editor directories and files
+.idea/
+.vscode/
+*.log
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# npm / pnpm / yarn cache
+.npm/
+.pnpm/
+yarn.lock
+
+# Temporary files
+*.tmp
