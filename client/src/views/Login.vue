@@ -1,14 +1,12 @@
 <template>
-    <div>
-        <h1>Bienvenido al login</h1>
-    </div>
+  <div class="container mt-5">
+    <h1>Login</h1>
+    <p>Formulario de acceso.</p>
+  </div>
 </template>
 
-<script>
-export default {
-  name: 'LoginPage',
-  props: {
-    msg: String
-  }
-}
+<script setup>
 </script>
+
+<style scoped>
+</style>

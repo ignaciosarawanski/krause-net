@@ -1,18 +1,14 @@
+<script setup>
+import Navbar from './components/Navbar.vue'
+</script>
+
 <template>
   <div>
     <Navbar />
-    <main class="container justify-content-center align-items-center d-flex" style="height: 100vh;">
-      <router-view />
-    </main>  
+    <router-view />
   </div>
 </template>
 
-<script>
-import Navbar from './components/NavBar.vue'
+<style scoped>
 
-export default {
-  components: {
-    Navbar
-  }
-}
-</script>
+</style>

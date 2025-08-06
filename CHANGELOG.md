@@ -7,7 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
-_No changes have been recorded yet._
+### Changed
+- Updated README with clearer setup instructions and added emojis.
+- Switched frontend tooling from Vue-CLI to Vite.
 
 ---
 
