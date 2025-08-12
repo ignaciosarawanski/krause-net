@@ -14,6 +14,7 @@ In development - Might contain errors and frequent changes.
 - [Vite](https://vite.dev) + [Vue](https://vuejs.org/)
 - [Bootstrap 5](https://getbootstrap.com)
 - [Express.js](https://expressjs.com/)
+- [Supabase](https://supabase.com/)
 
 ---
 

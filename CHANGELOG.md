@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 ### Changed
 - Updated README with clearer setup instructions and added emojis.
 - Switched frontend tooling from Vue-CLI to Vite.
+- Changed Express conection to work with Supabase.
 
 ---
 
